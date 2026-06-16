@@ -1,10 +1,11 @@
-# 🧠 AI CLI
+# 🧠 FREE AI CLI FOR MAC OS
 
 AI-powered terminal command generator for macOS.
 
 ## What it does
 
 Describe what you want to do in natural language, and AI will generate the terminal command for you. After execution, AI can explain the results.
+It also scans your mac for all available commands and packages and seves the to a json file, so ai can generate the prompt based on your tools.
 
 ## Installation
 
@@ -23,7 +24,7 @@ pip install -e .
 export OPENROUTER_API_KEY="your-api-key-here"
 ```
 
-Add to your `~/.zshrc` to persist:
+Add to your `~/.zshrc` or `~/.bashrc` to persist:
 
 ```bash
 echo 'export OPENROUTER_API_KEY="your-api-key-here"' >> ~/.zshrc
