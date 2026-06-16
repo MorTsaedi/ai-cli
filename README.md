@@ -2,6 +2,7 @@
 
 AI-powered terminal command generator for macOS.
 
+![terminal](https://i.ibb.co/r2vtSfWP/ai-cli.png)
 ## What it does
 
 Describe what you want to do in natural language, and AI will generate the terminal command for you. After execution, AI can explain the results.
