@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-cli"
+version = "0.1.0"
+description = "AI-powered terminal command generator"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+ai = "ai.cli:main"
+ai-discover = "ai.discover:main"
+
+[tool.setuptools.packages.find]
+include = ["ai*"]
